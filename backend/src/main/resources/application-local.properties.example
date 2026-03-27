@@ -1,0 +1,7 @@
+# LOCAL DEVELOPMENT OVERRIDES — TEMPLATE
+# Copy this file to application-local.properties and fill in your values.
+# The actual application-local.properties is gitignored and never committed.
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/FlightBookingDB
+spring.datasource.username=YOUR_DB_USERNAME
+spring.datasource.password=YOUR_DB_PASSWORD

@@ -1,0 +1,14 @@
+{
+  "data": [
+    {
+      "age": 34,
+      "contactNo": 6785451393,
+      "gender": "Female",
+      "id": 8,
+      "name": "Anu",
+      "seatNumber": 85
+    }
+  ],
+  "message": "All Passenger in a Booking Fetched",
+  "statusCode": 200
+}

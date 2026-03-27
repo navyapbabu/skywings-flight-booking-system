@@ -1,0 +1,36 @@
+# Root-level .gitignore for FlightBookingSystem
+
+# ─── Backend ───────────────────────────────────────────
+# Compiled output
+backend/target/
+
+# Local credentials — NEVER commit this file
+backend/src/main/resources/application-local.properties
+
+# Maven wrapper jar
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.vscode/
+
+# ─── Frontend ────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment variable files
+.env
+.env.local
+.env.*.local
+
+# ─── OS files ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log

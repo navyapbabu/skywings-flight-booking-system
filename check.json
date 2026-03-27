@@ -1,0 +1,32 @@
+{
+  "bookingDate": "2026-03-19T19:44:54.471798",
+  "flight": {
+    "airline": "IndiGo",
+    "arrivalDateTime": "2025-12-18T14:40:00",
+    "departureDateTime": "2025-12-18T12:20:00",
+    "destination": "Delhi",
+    "id": 4,
+    "price": 6599,
+    "source": "Pune",
+    "totalSeats": 179
+  },
+  "id": 7,
+  "passenger": [
+    {
+      "age": 34,
+      "contactNo": 6785451393,
+      "gender": "Female",
+      "id": 8,
+      "name": "Anu",
+      "seatNumber": 85
+    }
+  ],
+  "payment": {
+    "amount": 6599,
+    "id": 7,
+    "modeOfTransaction": "UPI",
+    "paymentDate": "2026-03-19T19:44:54.504666",
+    "status": "SUCCESSFUL"
+  },
+  "status": "BOOKED"
+}
